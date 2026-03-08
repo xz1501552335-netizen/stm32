@@ -1,0 +1,20 @@
+build
+mx.scratch
+!.settings
+# 编译生成的临时文件
+build/
+bin/
+obj/
+*.elf
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.crf
+
+# Mac 系统文件
+.DS_Store
+
+# VSCode 配置
+.vscode/
